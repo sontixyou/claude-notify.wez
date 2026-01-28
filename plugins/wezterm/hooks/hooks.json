@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "$CLAUDE_PLUGIN_PATH/scripts/on-session-start.sh"
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "$CLAUDE_PLUGIN_PATH/scripts/on-stop.sh"
+      }
+    ],
+    "Notification": [
+      {
+        "type": "command",
+        "command": "$CLAUDE_PLUGIN_PATH/scripts/on-notification.sh"
+      }
+    ]
+  }
+}
