@@ -1,0 +1,8 @@
+{
+  "name": "wezterm-notifications",
+  "version": "1.0.0",
+  "description": "Native notifications for Claude Code in WezTerm using OSC 777",
+  "author": "claude-notify.wez",
+  "homepage": "https://github.com/sontixyou/claude-notify.wez",
+  "hooks": "../hooks/hooks.json"
+}
